@@ -1,0 +1,129 @@
+2025-09-22 09:10:20,285 INFO [test_02_login.py(test_03_login_fail_pwd_error:44)] - 登录结果：密码错误1次,达到3次将锁定账户
+2025-09-22 09:11:28,959 INFO [test_02_login.py(test_04_login_fail_pwd_is_none:52)] - 登录结果：用户名或密码不能为空
+2025-09-22 10:20:44,379 INFO [test_02_login_ex.py(test_00_login:29)] - 登录结果：18800002001
+2025-09-22 10:21:05,023 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('class name', 'a-link1')，错误详情：Message: 
+
+2025-09-22 10:21:25,997 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('class name', 'a-link1')，错误详情：Message: 
+
+2025-09-22 10:21:46,137 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('class name', 'a-link1')，错误详情：Message: 
+
+2025-09-22 10:50:34,980 INFO [test_02_login_ex.py(test_00_login:32)] - 登录结果：18800002001
+2025-09-22 10:50:56,919 INFO [test_02_login_ex.py(test_00_login:32)] - 登录结果：用户不存在
+2025-09-22 10:51:11,468 INFO [test_02_login_ex.py(test_00_login:32)] - 登录结果：密码错误1次,达到3次将锁定账户
+2025-09-22 10:51:26,935 INFO [test_02_login_ex.py(test_00_login:32)] - 登录结果：用户名或密码不能为空
+2025-09-22 11:06:19,814 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：18800002001
+2025-09-22 11:06:30,743 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：用户不存在
+2025-09-22 11:06:44,656 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：密码错误1次,达到3次将锁定账户
+2025-09-22 11:06:44,656 INFO [test_02_login_ex.py(test_00_login:40)] - 用例执行异常：assert '密码错误' == '密码错误1次,达到3次将锁定账户'
+  
+  - 密码错误1次,达到3次将锁定账户
+  + 密码错误
+2025-09-22 11:06:55,205 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：用户名或密码不能为空
+2025-09-22 11:06:55,205 INFO [test_02_login_ex.py(test_00_login:40)] - 用例执行异常：assert '密码不能为空' == '用户名或密码不能为空'
+  
+  - 用户名或密码不能为空
+  ? ----
+  + 密码不能为空
+2025-09-22 11:10:27,676 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：18800002001
+2025-09-22 11:10:50,600 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：用户不存在
+2025-09-22 11:11:41,614 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：密码错误1次,达到3次将锁定账户
+2025-09-22 11:12:21,263 INFO [test_02_login_ex.py(test_00_login:34)] - 登录结果：用户名或密码不能为空
+2025-09-22 15:28:41,312 INFO [test_03_open_account.py(test_01_open_account_success:28)] - 开通托管资金的结果：UserRegister OK
+2025-09-22 17:14:33,371 INFO [test_04_credit_application.py(test_01_credit_application_success:24)] - 额度申请结果：100,000.00
+2025-09-22 17:17:24,098 INFO [test_04_credit_application.py(test_01_credit_application_success:26)] - 额度申请结果：100,000.00
+2025-09-22 17:17:24,381 ERROR [test_04_credit_application.py(test_01_credit_application_success:35)] - 额度申请失败：assert '100000.00' == '100,000.00'
+  
+  - 100,000.00
+  ?    -
+  + 100000.00
+2025-09-22 17:19:05,628 INFO [test_04_credit_application.py(test_01_credit_application_success:27)] - 额度申请结果：100,000.00
+2025-09-22 17:19:05,853 ERROR [test_04_credit_application.py(test_01_credit_application_success:36)] - 额度申请失败：assert '10,000.00' == '100,000.00'
+  
+  - 100,000.00
+  ?  -
+  + 10,000.00
+2025-09-22 20:35:55,099 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.128); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0x7ff78da9fc95+79861]
+	GetHandleVerifier [0x0x7ff78da9fcf0+79952]
+	(No symbol) [0x0x7ff78d81cada]
+	(No symbol) [0x0x7ff78d808995]
+	(No symbol) [0x0x7ff78d82dbda]
+	(No symbol) [0x0x7ff78d8a4346]
+	(No symbol) [0x0x7ff78d8c48c2]
+	(No symbol) [0x0x7ff78d89c8b3]
+	(No symbol) [0x0x7ff78d865272]
+	(No symbol) [0x0x7ff78d866043]
+	GetHandleVerifier [0x0x7ff78dd5b9cd+2946349]
+	GetHandleVerifier [0x0x7ff78dd55c4a+2922410]
+	GetHandleVerifier [0x0x7ff78dd759d7+3052855]
+	GetHandleVerifier [0x0x7ff78dabaa7e+189918]
+	GetHandleVerifier [0x0x7ff78dac2a1f+222591]
+	GetHandleVerifier [0x0x7ff78daa8ab4+116244]
+	GetHandleVerifier [0x0x7ff78daa8c69+116681]
+	GetHandleVerifier [0x0x7ff78da8f048+11176]
+	BaseThreadInitThunk [0x0x7ffdd821e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd9dfc34c+44]
+
+2025-09-22 20:36:05,902 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('id', 'keywords')，错误详情：Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=140.0.7339.128)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff78da9fc95+79861]
+	GetHandleVerifier [0x0x7ff78da9fcf0+79952]
+	(No symbol) [0x0x7ff78d81cada]
+	(No symbol) [0x0x7ff78d7f4b91]
+	(No symbol) [0x0x7ff78d8a40fe]
+	(No symbol) [0x0x7ff78d8c48c2]
+	(No symbol) [0x0x7ff78d89c8b3]
+	(No symbol) [0x0x7ff78d865272]
+	(No symbol) [0x0x7ff78d866043]
+	GetHandleVerifier [0x0x7ff78dd5b9cd+2946349]
+	GetHandleVerifier [0x0x7ff78dd55c4a+2922410]
+	GetHandleVerifier [0x0x7ff78dd759d7+3052855]
+	GetHandleVerifier [0x0x7ff78dabaa7e+189918]
+	GetHandleVerifier [0x0x7ff78dac2a1f+222591]
+	GetHandleVerifier [0x0x7ff78daa8ab4+116244]
+	GetHandleVerifier [0x0x7ff78daa8c69+116681]
+	GetHandleVerifier [0x0x7ff78da8f048+11176]
+	BaseThreadInitThunk [0x0x7ffdd821e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd9dfc34c+44]
+
+2025-09-22 20:38:47,722 INFO [test_04_credit_application.py(test_01_credit_application_success:27)] - 额度申请结果：100,000.00
+2025-09-22 20:39:53,030 INFO [test_04_credit_application_ex.py(test_01_credit_application_success:19)] - 额度申请结果：100,000.00
+2025-09-22 20:45:27,383 INFO [test_04_credit_application_ex.py(test_01_credit_application_success:17)] - 额度申请结果：100,000.00
+2025-09-22 20:46:34,356 INFO [test_04_credit_application_ex.py(test_01_credit_application_success:17)] - 额度申请结果：100,000.00
+2025-09-22 22:23:24,935 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('xpath', '//*[text()="额度申请审核"]')，错误详情：Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff78da9fc95+79861]
+	GetHandleVerifier [0x0x7ff78da9fcf0+79952]
+	(No symbol) [0x0x7ff78d81cada]
+	(No symbol) [0x0x7ff78d874457]
+	(No symbol) [0x0x7ff78d87471c]
+	(No symbol) [0x0x7ff78d8c8217]
+	(No symbol) [0x0x7ff78d89cb1f]
+	(No symbol) [0x0x7ff78d8c4f8b]
+	(No symbol) [0x0x7ff78d89c8b3]
+	(No symbol) [0x0x7ff78d865272]
+	(No symbol) [0x0x7ff78d866043]
+	GetHandleVerifier [0x0x7ff78dd5b9cd+2946349]
+	GetHandleVerifier [0x0x7ff78dd55c4a+2922410]
+	GetHandleVerifier [0x0x7ff78dd759d7+3052855]
+	GetHandleVerifier [0x0x7ff78dabaa7e+189918]
+	GetHandleVerifier [0x0x7ff78dac2a1f+222591]
+	GetHandleVerifier [0x0x7ff78daa8ab4+116244]
+	GetHandleVerifier [0x0x7ff78daa8c69+116681]
+	GetHandleVerifier [0x0x7ff78da8f048+11176]
+	BaseThreadInitThunk [0x0x7ffdd821e8d7+23]
+	RtlUserThreadStart [0x0x7ffdd9dfc34c+44]
+
+2025-09-22 22:24:39,904 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('css selector', '.ace.ng-pristine.ng-untouched.ng-valid')，错误详情：Message: 
+
+2025-09-22 22:30:08,923 ERROR [page_base.py(fd_element:27)] - 元素定位超时，定位信息：('css selector', '.ace.ng-pristine.ng-untouched.ng-valid')，错误详情：Message: 
+
+2025-09-22 22:33:08,854 INFO [test_05.py(test_01_credit_application_success:12)] - 额度申请审核结果为：通过
+2025-09-22 22:43:07,123 INFO [test_05.py(test_01_credit_application_success:12)] - 额度申请审核结果为：通过
+2025-09-22 22:44:45,038 INFO [test_05.py(test_01_credit_application_success:13)] - 额度申请审核结果为：通过
+2025-09-22 22:45:21,876 INFO [test_04_credit_application_ex.py(test_01_credit_application_success:17)] - 额度申请结果：100,000.00

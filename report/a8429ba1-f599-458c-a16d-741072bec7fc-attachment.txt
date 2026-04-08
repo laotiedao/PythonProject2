@@ -1,0 +1,1 @@
+[32mINFO    [0m root:test_06_loan_manager_ex.py:16 额度审核结果：通过
