@@ -1,1 +1,0 @@
-ERROR    root:page_base.py:28 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message:

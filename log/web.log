@@ -24,3 +24,4 @@ Stacktrace:
 
 2026-04-08 20:33:41,995 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message: 
 
+2026-04-08 20:47:31,108 INFO [test_00_business_ex.py(test_00_business_success:32)] - 额度审核结果：通过

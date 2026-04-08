@@ -3,6 +3,7 @@ import time
 import pytest
 from selenium import webdriver
 from selenium.webdriver.chrome.service import Service
+from selenium.webdriver.chrome.options import Options
 from pages.page_login import Login
 from pages.page_back_login import BackLogin
 from config import *
@@ -12,9 +13,12 @@ from config import *
 def web_driver():
     """Chrome浏览器"""
     # 前置:创建浏览器驱动对象
-    path = r"C:\Program Files\Python311\chromedriver.exe"  # 定义驱动路径
+    chrome_options = Options()
+    chrome_options.binary_location = r"D:\123pan\chrome-win64\chrome.exe"  # 指定Chrome浏览器路径
+    
+    path = r"D:\BaoMiaoDownloads\anaconda3\Scripts\chromedriver.exe"  # 定义驱动路径
     ser = Service(executable_path=path)  # 实例化Chrome浏览器服务驱动
-    driver = webdriver.Chrome(service=ser)  # 打开Chrome浏览器
+    driver = webdriver.Chrome(service=ser, options=chrome_options)  # 打开Chrome浏览器
     # 设置浏览器最大化
     driver.maximize_window()
     driver.implicitly_wait(10)
