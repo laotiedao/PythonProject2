@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_02_login_ex.py:34 登录结果：密码错误1次,达到3次将锁定账户

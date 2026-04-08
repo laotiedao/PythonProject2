@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_04_credit_application_ex.py:16 额度申请结果：100,000.00

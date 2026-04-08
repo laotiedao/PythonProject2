@@ -18,5 +18,5 @@ USER = "18800002008"
 PWD = "Aa123456"
 # 管理员信息
 USERNAME = "admin"
-PASSWORD = "HM_2025_test"
+PASSWORD = "HM_2026_test"
 IMG_CODE = "8888"

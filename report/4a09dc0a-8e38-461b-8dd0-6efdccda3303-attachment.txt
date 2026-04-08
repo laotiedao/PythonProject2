@@ -1,1 +1,0 @@
-[32mINFO    [0m root:test_00_business_ex.py:32 额度审核结果：通过
