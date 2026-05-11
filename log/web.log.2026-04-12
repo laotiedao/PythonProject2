@@ -1,0 +1,2 @@
+2026-04-12 17:08:25,103 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message: 
+

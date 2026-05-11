@@ -1,0 +1,27 @@
+2026-04-08 20:28:44,238 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=147.0.7727.24); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	chromedriver!GetHandleVerifier [0x7ff7c220ae35+14915]
+	chromedriver!GetHandleVerifier [0x7ff7c220aea0+14980]
+	chromedriver!(No symbol) [0x7ff7c1f6d8fd]
+	chromedriver!(No symbol) [0x7ff7c1f58a72]
+	chromedriver!(No symbol) [0x7ff7c1f7f1e1]
+	chromedriver!(No symbol) [0x7ff7c1ff7700]
+	chromedriver!(No symbol) [0x7ff7c2014742]
+	chromedriver!(No symbol) [0x7ff7c1fb9368]
+	chromedriver!(No symbol) [0x7ff7c1fba253]
+	chromedriver!GetHandleVerifier [0x7ff7c2516da9+320889]
+	chromedriver!GetHandleVerifier [0x7ff7c251133b+31ae1b]
+	chromedriver!GetHandleVerifier [0x7ff7c2533982+33d462]
+	chromedriver!GetHandleVerifier [0x7ff7c22280a5+31b85]
+	chromedriver!GetHandleVerifier [0x7ff7c2230d8c+3a86c]
+	chromedriver!GetHandleVerifier [0x7ff7c2214304+1dde4]
+	chromedriver!GetHandleVerifier [0x7ff7c22144b6+1df96]
+	chromedriver!GetHandleVerifier [0x7ff7c21f9047+2b27]
+	KERNEL32!BaseThreadInitThunk [0x7ffb4571e8d7+17]
+	ntdll!RtlUserThreadStart [0x7ffb463ac48c+2c]
+
+2026-04-08 20:33:41,995 ERROR [page_base.py(fd_element:28)] - 元素定位超时，定位信息：('xpath', "//*[text()='注册成功！']")，错误详情：Message: 
+
+2026-04-08 20:47:31,108 INFO [test_00_business_ex.py(test_00_business_success:32)] - 额度审核结果：通过
