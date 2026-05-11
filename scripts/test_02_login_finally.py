@@ -6,24 +6,16 @@ from tools import DriverTools, read_json
 
 class TestLogin(object):
 
-    def setup_method(self):
-        # 获取driver
-        dr = DriverTools.get_driver()
-        # 创建页面对象
-        self.login_page = Login(dr)
-        # 打开网页
-        self.login_page.open_url()
-
-    def teardown_method(self):
-        DriverTools.quit_driver()
-
     arg_names = "username,pwd,expect,img"
 
     @pytest.mark.parametrize(arg_names, read_json("login_data.json"))
-    def test_00_login(self, username, pwd, expect, img):
+    def test_00_login(self, username, pwd, expect, img,web_driver):
         """登录"""
         try:
+            #创建登录页面对象
+            self.login_page = Login(web_driver)
             # 调用登录方法
+            self.login_page.open_url()
             self.login_page.login(username, pwd)
             # 判断登录结果
             if username == expect:  # 登录成功
